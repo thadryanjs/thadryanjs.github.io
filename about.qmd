@@ -28,7 +28,7 @@ I'm interested in statistical methods to reduce disparities and inefficiencies i
 
 I Previously to identify biomarkers for Alzheimer's Dementia, Heart Failure, and COVID-19. The overarching goal was to find reliable markers of disease or to compare existing methods to determine which diagnostic approach was optimal in terms of expense or invasiveness
 
-## Previous Work
+## Previous Work: General Applied Statistics and Scientific Programming
 
 Before starting my PhD, my work fell roughly into five (often overlapping) spheres.
 

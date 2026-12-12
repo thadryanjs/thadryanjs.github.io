@@ -22,7 +22,7 @@ about:
       href: https://www.linkedin.com/in/thadryan-sweeney-10b938a/
 ---
 
-<h4> { biostatistics, machine learning, drug epidemiology } </h4>
+<h4> { biostatistics, machine learning, epidemiology } </h4>
 
 <p></p>
 

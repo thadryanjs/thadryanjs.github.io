@@ -52,14 +52,15 @@ div pre {
 /* moon token overrides (base: a11y-dark; selectors match quarto's specificity) */
 code span.co, code span.do { color: #4c4c57; font-style: italic; }   /* comment */
 code span.st, code span.ch, code span.ss { color: #777d77; }        /* string */
-code span.kw, code span.cf, code span.im { color: #7a8aa6; font-weight: normal; } /* keyword */
-code span.fu { color: #626e85; }                                    /* function */
-code span.dv, code span.fl, code span.bn { color: #b39066; }        /* number */
-code span.cn, code span.bu, code span.an { color: #b5b3a5; }        /* constant */
-code span.dt { color: #6d748c; }                                    /* type */
-code span.op, code span.sy { color: #575d70; }                      /* operator */
-code span.va, code span.sc { color: #a2a2ad; }                      /* variable */
-code span.at, code span.pp, code span.ex { color: #817882; }        /* attribute */
+code span.kw, code span.cf { color: #7a8aa6; font-weight: normal; }     /* keyword: blue */
+code span.im { color: #b39066; }                                   /* import: orange */
+code span.fu { color: #626e85; }                                   /* function: darkened blue */
+code span.dv, code span.fl, code span.sy { color: #b39066; }       /* number, symbol: orange */
+code span.cn, code span.bu, code span.an { color: #b5b3a5; }       /* constant */
+code span.dt { color: #6d748c; }                                   /* type: slate */
+code span.op { color: #575d70; }                                   /* operator */
+code span.va, code span.sc { color: #817882; }                     /* variable: purple */
+code span.at, code span.pp, code span.ex { color: #817882; }        /* attribute: purple */
 code span.er, code span.al, code span.wa { color: #b39066; font-weight: bold; } /* error */
 
 /* table.dataframe {

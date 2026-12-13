@@ -10,7 +10,7 @@ listing:
   sort-ui: true
   filter-ui: true
 page-layout: full
-title-block-banner: "#151515"
+title-block-banner: "#6d748c"
 ---
 
 > Tidbits on statistics, programming, science, and their collision with the world.

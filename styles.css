@@ -44,14 +44,23 @@ div.quarto-title-meta-heading {
   color:rgb(204, 204, 204)
 }
 
-div pre  {
-   color: #5E5E5E;
+/* code blocks: neomodern "moon" (nvim colorscheme) */
+div pre {
+  background-color: #151515;
+  border-radius: 8px;
 }
-
-div pre code  {
-  background-color: rgb(204, 204, 204);
-  color: black;
-}
+/* moon token overrides (base: a11y-dark) */
+.co, .do { color: #4c4c57; font-style: italic; }            /* comment */
+.st, .ch, .ss { color: #777d77; }                          /* string */
+.kw, .cf, .im { color: #7a8aa6; font-weight: normal; }     /* keyword */
+.fu { color: #626e85; }                                    /* function */
+.dv, .fl, .bn { color: #b39066; }                          /* number */
+.cn, .bu, .an { color: #b5b3a5; }                          /* constant */
+.dt { color: #6d748c; }                                    /* type */
+.op, .sy { color: #575d70; }                               /* operator */
+.va, .sc { color: #a2a2ad; }                               /* variable */
+.at, .pp, .ex { color: #817882; }                          /* attribute */
+.er, .al, .wa { color: #b39066; font-weight: bold; }       /* error */
 
 /* table.dataframe {
   color: rgb(204, 204, 204)
@@ -124,11 +133,11 @@ h5 {
 }
 
 code {
-  background-color: #000000; 
-  border: 1px solid black;
+  background-color: #151515;
+  border: none;
   border-radius: 8px;
-  padding: 8px;
-  color: rgb(8, 170, 185);
+  padding: 2px 5px;
+  color: #a2a2ad;
 }
 
 p {

@@ -20,10 +20,12 @@ about:
       href: https://www.linkedin.com/in/thadryan-sweeney-10b938a/
 ---
 
+<!--
 <p>
   For computational and data science projects, see my
   <a href="https://github.com/sweeney-th/Portfolio">portfolio</a>.
 </p>
+-->
 
 <p>
   <embed src="assets/00-cv.pdf" type="application/pdf" width="1000" height="2550">

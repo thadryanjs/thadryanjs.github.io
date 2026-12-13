@@ -1,4 +1,5 @@
 /*-- scss:defaults --*/
 
-$accent-green: rgb(100, 155, 143);
-$primary: $accent-green !default;
+/* accent: neomodern "moon" keyword blue (was teal rgb(100,155,143)) */
+$accent-blue: #7a8aa6;
+$primary: $accent-blue !default;

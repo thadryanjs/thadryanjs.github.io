@@ -5,7 +5,7 @@ execute:
 website:
   title: "Thadryan J. Sweeney, MS | Medical Data Scientist"
   navbar:
-    background: "#606c81"
+    background: "#3a404b"
     left:
       - about.qmd
       - cv.qmd

@@ -221,3 +221,9 @@ h1.title {
   background-color: #242323;
   color: rgb(204, 204, 204);
 }
+
+/* center the section links (about/cv/blog) in the navbar */
+.navbar-collapse .navbar-nav:first-of-type {
+  margin-left: auto;
+  margin-right: auto;
+}

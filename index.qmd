@@ -26,19 +26,13 @@ about:
 
 <p></p>
 
-<h3> "Like Moneyball for healthcare" </h3>
-
 <p></p>
 
 I'm a Firefighter and Human Services Professional turned Data Scientist interested in statistical approaches to understanding and optimizing biomedical systems large and small. My goal is to conduct research that leads to more efficient use of resources, more personalized care, and that reduces friction and suffering.
 
-I'm currently pursuing a PhD in <a href="https://geiselmed.dartmouth.edu/qbs/">Quantitative Biomedical Sciences</a>, where I am advised by <a href="https://wesleymarrero.wixsite.com/home"> Wesley Marrero </a> of the <a href="https://or.engineering.dartmouth.edu"> Operations Research Group</a>. My research focuses on finding optimal policy-level treatment strategies for opioid use disorder treatment using reinforcement learning as well as traditional biostatistics. I'm also working on more general epidemiological projects related to disparities in access to medication for opioid use disorder.
+I'm currently pursuing a PhD in <a href="https://geiselmed.dartmouth.edu/qbs/">Quantitative Biomedical Sciences</a> at Dartmouth College, where I am advised by <a href="https://wesleymarrero.wixsite.com/home"> Wesley Marrero </a> of the <a href="https://or.engineering.dartmouth.edu"> Operations Research Group</a>. My work spans applied biostatistics, scientific software, and distribution-free uncertainty quantification, with anticipated defense in late March 2027.
 
-Before starting my doctorate, I worked at Mass General Hospital evaluating biomarkers in the <a href="https://www.actru.org/"> Alzheimer's Clinical & Translational Research Unit </a> and the <a href="https://cvrc.massgeneral.org/"> Cardiovascular Research Center</a>.
-
-I also taught an introductory class in the
-<a href="https://www.northeastern.edu/graduate/program/master-of-science-in-bioinformatics-online-14245/">Bioinformatics MS </a>
-program at Northeastern University.
+Before starting my doctorate, I was an instructor for <a href="https://www.northeastern.edu/graduate/program/master-of-science-in-bioinformatics-online-14245/">Bioinformatics Methods I</a> in the Bioinformatics MS program at Northeastern University (2020&ndash;2022), and worked at Mass General Hospital evaluating biomarkers in the <a href="https://www.actru.org/"> Alzheimer's Clinical &amp; Translational Research Unit </a> and the <a href="https://cvrc.massgeneral.org/"> Cardiovascular Research Center</a>.
 
 When I'm not doing science-y stuff, I play RPGs or make cartoons.
 

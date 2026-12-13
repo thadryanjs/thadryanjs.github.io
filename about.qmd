@@ -24,24 +24,17 @@ about:
 
 ## Research Focus
 
-I work on statistical methods for decision-making under uncertainty, with a focus on distribution-free uncertainty quantification (e.g., conformal prediction) in applied biostatistics and scientific software. Current applied work includes cost and outcomes analysis of robotic surgery.
+I am a Medical Data Scientist and PhD candidate at Dartmouth College, working in applied biostatistics, scientific software, and distribution-free uncertainty quantification, with experience teaching bioinformatics and programming.
 
 I previously worked to identify biomarkers for Alzheimer's Dementia, Heart Failure, and COVID-19. The overarching goal was to find reliable markers of disease or to compare existing methods to determine which diagnostic approach was optimal in terms of expense or invasiveness
 
 ## Previous Work: General Applied Statistics and Scientific Programming
 
-Before starting my PhD, my work fell roughly into five (often overlapping) spheres.
+Before starting my PhD, my work fell roughly into four (often overlapping) spheres.
 
-### General Research Programming
+### Scientific Software
 
-I worked on <a href="https://microrna-atlas.omics.kitchen/"> apps </a>
-that complement <a href="https://www.frontiersin.org/articles/10.3389/fcell.2022.804164/full"> publications </a>
-to make their content easier to use and increase engagement.
-
-### Original Software
-
-I worked on creating new software for unmet needs. One example is our <a href="https://covid.omics.kitchen/"> Bayesian COVID Diagnostics app.</a> This serves to complement our <a href="https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-021-06257-7"> manuscript </a> on lateral flow assays for SARS-CoV-2 antibodies as well as providing the user with an easy-to-use tool to avoid the pitfalls of black-and-white thinking about diagnostics and counter-intuitive conditional
-probability. Another is <a href="https://omics-kitchen.github.io/ContrApption/"> ContrApption</a>, which is a JavaScript-powered R package that allows to user to create an interactive widget for exploring the results of differential expression experiments or any dataset with similar structure.
+I built tools and apps around published research — the <a href="https://microrna-atlas.omics.kitchen/"> miRNA atlas </a> complementing our <a href="https://www.frontiersin.org/articles/10.3389/fcell.2022.804164/full"> tissue-atlas publication </a>, the <a href="https://covid.omics.kitchen/"> Bayesian COVID Diagnostics app </a> complementing our <a href="https://bmcinfectdis.biomedcentral.com/articles/10.1186/s12879-021-06257-7"> manuscript </a> on lateral flow assays for SARS-CoV-2 antibodies — a tool that avoids the pitfalls of black-and-white diagnostic thinking and counter-intuitive conditional probability — and <a href="https://omics-kitchen.github.io/ContrApption/"> ContrApption</a>, a JavaScript-powered R package that lets the user create an interactive widget for exploring the results of differential expression experiments or any dataset with similar structure.
 
 ### Statistics for biomarkers
 

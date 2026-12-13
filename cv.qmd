@@ -27,9 +27,13 @@ about:
 </p>
 -->
 
+<h2>Curriculum Vitae</h2>
+
 <p>
   <embed src="assets/00-cv.pdf" type="application/pdf" width="1000" height="2550">
 </p>
+
+<h2>Résumé</h2>
 
 <p>
   <embed src="assets/01-resume.pdf" type="application/pdf" width="1000" height="2550">

@@ -22,9 +22,8 @@ div.category {
 }
 
 div.cell-output-display {
-  border:  1px solid black;
-  border-radius: 8px;
-  padding: 5px;
+  border: none;
+  padding: 0;
 }
 
 div.listing-date {
@@ -230,4 +229,12 @@ h1.title {
 /* blog listing post titles: moon orange, readable */
 h3.listing-title a {
   color: #b39066;
+}
+
+/* cell outputs (dataframes, printed values): bootstrap's pre code{color:inherit}
+   drags them to near-black on dark bg; force moon fg */
+pre code {
+  color: #a2a2ad;
+  background-color: transparent;
+  padding: 0;
 }

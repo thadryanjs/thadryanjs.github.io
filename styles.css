@@ -190,9 +190,10 @@ span {
 /* #home-intro {
   align:center;  
 } */
-/* navbar title slightly smaller */
+/* navbar brand: bigger + bolder */
 .navbar-brand {
-  font-size: 1rem;
+  font-size: 1.25rem;
+  font-weight: 700;
 }
 
 /* page titles ([ CV ], [ What I Work On ], etc): moon orange, bold */

@@ -195,12 +195,12 @@ span {
   font-size: 1rem;
 }
 
-/* banner title (2.4em; bold; moon orange like [ What I Work On ] headers) */
-.quarto-title-banner {
-  background-color: #151515; /* moon black (was primary blue) */
+/* page titles ([ CV ], [ What I Work On ], etc): moon orange, bold */
+h1.title {
+  color: #b39066; /* moon orange */
+  font-weight: 700;
 }
+/* banner title bigger (listing page only) */
 .quarto-title-banner h1.title {
   font-size: 2.4em;
-  font-weight: 700;
-  color: #b39066; /* moon orange */
 }

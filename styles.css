@@ -226,3 +226,8 @@ h1.title {
   margin-left: auto;
   margin-right: auto;
 }
+
+/* blog listing post titles: moon orange, readable */
+h3.listing-title a {
+  color: #b39066;
+}

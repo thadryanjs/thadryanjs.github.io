@@ -95,7 +95,13 @@ ul li {
 
 a {
   text-decoration: none;
-  color: #a8b2c4; /* moon: lighten(keyword blue 35%) */
+  color: #aebfd8; /* moon: lighter, more blue */
+}
+
+/* content links always underlined so they read as links */
+main p a, main li a, .about-links a, .quarto-title a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 a:hover {

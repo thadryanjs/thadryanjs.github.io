@@ -53,15 +53,15 @@ div pre {
 code span.co, code span.do { color: #4c4c57; font-style: italic; }   /* comment */
 code span.st, code span.ch, code span.ss { color: #777d77; }        /* string */
 code span.kw, code span.cf { color: #7a8aa6; font-weight: normal; }     /* keyword: blue */
-code span.im { color: #b39066; }                                   /* import: orange */
+code span.im { color: #777d77; }                                   /* import: moon green */
 code span.fu { color: #626e85; }                                   /* function: darkened blue */
-code span.dv, code span.fl, code span.sy { color: #b39066; }       /* number, symbol: orange */
+code span.dv, code span.fl, code span.sy { color: #777d77; }       /* number, symbol: moon green */
 code span.cn, code span.bu, code span.an { color: #b5b3a5; }       /* constant */
 code span.dt { color: #6d748c; }                                   /* type: slate */
 code span.op { color: #575d70; }                                   /* operator */
 code span.va, code span.sc { color: #817882; }                     /* variable: purple */
 code span.at, code span.pp, code span.ex { color: #817882; }        /* attribute: purple */
-code span.er, code span.al, code span.wa { color: #b39066; font-weight: bold; } /* error */
+code span.er, code span.al, code span.wa { color: #777d77; font-weight: bold; } /* error */
 
 /* table.dataframe {
   color: rgb(204, 204, 204)
@@ -98,9 +98,6 @@ a {
   color: #aebfd8; /* moon: lighter, more blue */
 }
 
-.tagline {
-  color: #b39066; /* moon orange, front page accent */
-}
 
 a:hover {
   text-decoration: underline;
@@ -113,28 +110,25 @@ h1 {
   
 }
 
+h2, h3, h4, h5 {
+  font-family:'Helvetica', 'Arial', 'Sans-Serif';
+  color: #777d77; /* moon green sage (test: was moon orange) */
+}
+
 h2 {
   font-size: 2.25em;
-  font-family:'Helvetica', 'Arial', 'Sans-Serif';
-  color: rgb(204, 204, 204); /* "Hi there!... */
 }
 
 h3 {
   font-size: 2.0em;
-  font-family:'Helvetica', 'Arial', 'Sans-Serif';
-  color: rgb(204, 204, 204); /* "Hi there!... */
 }
 
 h4 {
   font-size: 1.75em;
-  font-family:'Helvetica', 'Arial', 'Sans-Serif';
-  color: rgb(204, 204, 204); /* "Hi there!... */
 }
 
 h5 {
   font-size: 1.5em;
-  font-family:'Helvetica', 'Arial', 'Sans-Serif';
-  color: rgb(204, 204, 204); /* "Hi there!... */
 }
 
 code {
@@ -201,7 +195,12 @@ span {
   font-size: 1rem;
 }
 
-/* banner title one step smaller (2.5em -> 2.25em), avoid smush */
+/* banner title (2.4em; bold; moon orange like [ What I Work On ] headers) */
+.quarto-title-banner {
+  background-color: #151515; /* moon black (was primary blue) */
+}
 .quarto-title-banner h1.title {
-  font-size: 2.25em;
+  font-size: 2.4em;
+  font-weight: 700;
+  color: #b39066; /* moon orange */
 }

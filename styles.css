@@ -98,10 +98,8 @@ a {
   color: #aebfd8; /* moon: lighter, more blue */
 }
 
-/* content links always underlined so they read as links */
-main p a, main li a, .about-links a, .quarto-title a {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+.tagline {
+  color: #b39066; /* moon orange, front page accent */
 }
 
 a:hover {

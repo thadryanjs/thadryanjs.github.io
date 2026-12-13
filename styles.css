@@ -1,11 +1,10 @@
 /* css styles */
 html {
-  /* background-color: #242323; */
-  background-color: #383d3f;
+  background-color: #404043; /* moon alt */
 }
 /* 181a1b; */
 body {
-  background-color: #242323; 
+  background-color: #1d1d1d; /* moon line */
   margin: 60px auto;
   width: 70%;
 }
@@ -23,9 +22,8 @@ div.category {
 }
 
 div.cell-output-display {
-  border:  1px solid black;
-  border-radius: 8px;
-  padding: 5px;
+  border: none;
+  padding: 0;
 }
 
 div.listing-date {
@@ -44,26 +42,35 @@ div.quarto-title-meta-heading {
   color:rgb(204, 204, 204)
 }
 
-div pre  {
-   color: #5E5E5E;
+/* code blocks: neomodern "moon" (nvim colorscheme) */
+div pre {
+  background-color: #151515;
+  border-radius: 8px;
 }
-
-div pre code  {
-  background-color: rgb(204, 204, 204);
-  color: black;
-}
+/* moon token overrides (base: a11y-dark; selectors match quarto's specificity) */
+code span.co, code span.do { color: #616170; font-style: italic; } /* lifted for web readability */   /* comment */
+code span.st, code span.ch, code span.ss { color: #777d77; }        /* string */
+code span.kw, code span.cf { color: #7a8aa6; font-weight: normal; }     /* keyword: blue */
+code span.im { color: #777d77; }                                   /* import: moon green */
+code span.fu { color: #626e85; }                                   /* function: darkened blue */
+code span.dv, code span.fl, code span.sy { color: #777d77; }       /* number, symbol: moon green */
+code span.cn, code span.bu, code span.an { color: #b5b3a5; }       /* constant */
+code span.dt { color: #6d748c; }                                   /* type: slate */
+code span.op { color: #6a7085; } /* lifted for web readability */                                   /* operator */
+code span.va, code span.sc { color: #817882; }                     /* variable: purple */
+code span.at, code span.pp, code span.ex { color: #817882; }        /* attribute: purple */
+code span.er, code span.al, code span.wa { color: #777d77; font-weight: bold; } /* error */
 
 /* table.dataframe {
   color: rgb(204, 204, 204)
 } */
 
 tbody {
-  background-color: rgb(204, 204, 204);
+  background-color: #272727; /* moon visual */
+  color: rgb(204, 204, 204);
 }
-
-text {
-  font-family:'Helvetica', 'Arial', 'Sans-Serif';
-  color: rgb(204, 204, 204); /* "Hi there!... */
+td, th {
+  color: rgb(204, 204, 204);
 }
 
 nav ul, footer ul {
@@ -85,8 +92,9 @@ ul li {
 
 a {
   text-decoration: none;
-  color: rgb(100, 155, 143);
+  color: #aebfd8; /* moon: lighter, more blue */
 }
+
 
 a:hover {
   text-decoration: underline;
@@ -99,36 +107,33 @@ h1 {
   
 }
 
+h2, h3, h4, h5 {
+  font-family:'Helvetica', 'Arial', 'Sans-Serif';
+  color: #777d77; /* moon green sage (test: was moon orange) */
+}
+
 h2 {
   font-size: 2.25em;
-  font-family:'Helvetica', 'Arial', 'Sans-Serif';
-  color: rgb(204, 204, 204); /* "Hi there!... */
 }
 
 h3 {
   font-size: 2.0em;
-  font-family:'Helvetica', 'Arial', 'Sans-Serif';
-  color: rgb(204, 204, 204); /* "Hi there!... */
 }
 
 h4 {
   font-size: 1.75em;
-  font-family:'Helvetica', 'Arial', 'Sans-Serif';
-  color: rgb(204, 204, 204); /* "Hi there!... */
 }
 
 h5 {
   font-size: 1.5em;
-  font-family:'Helvetica', 'Arial', 'Sans-Serif';
-  color: rgb(204, 204, 204); /* "Hi there!... */
 }
 
 code {
-  background-color: #000000; 
-  border: 1px solid black;
+  background-color: #151515;
+  border: none;
   border-radius: 8px;
-  padding: 8px;
-  color: rgb(8, 170, 185);
+  padding: 2px 5px;
+  color: #a2a2ad;
 }
 
 p {
@@ -182,3 +187,54 @@ span {
 /* #home-intro {
   align:center;  
 } */
+/* navbar brand: bigger + bolder */
+.navbar-brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+/* page titles ([ CV ], [ What I Work On ], etc): moon orange, bold */
+h1.title {
+  color: #b39066; /* moon orange */
+  font-weight: 700;
+}
+/* banner title bigger (listing page only) */
+.quarto-title-banner h1.title {
+  font-size: 2.4em;
+}
+
+/* listing sort/filter widgets: soften white to grey */
+.quarto-listing .form-select,
+.quarto-listing .form-control {
+  background-color: #3a3a42;
+  border-color: #4c4c57;
+  color: rgb(204, 204, 204);
+}
+.quarto-listing .input-group-text {
+  background-color: #31313a;
+  border-color: #4c4c57;
+  color: rgb(204, 204, 204);
+}
+.quarto-listing option {
+  background-color: #242323;
+  color: rgb(204, 204, 204);
+}
+
+/* center the section links (about/cv/blog) in the navbar */
+.navbar-collapse .navbar-nav:first-of-type {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* blog listing post titles: moon orange, readable */
+h3.listing-title a {
+  color: #b39066;
+}
+
+/* cell outputs (dataframes, printed values): bootstrap's pre code{color:inherit}
+   drags them to near-black on dark bg; force moon fg */
+pre code {
+  color: #a2a2ad;
+  background-color: transparent;
+  padding: 0;
+}

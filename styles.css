@@ -204,3 +204,20 @@ h1.title {
 .quarto-title-banner h1.title {
   font-size: 2.4em;
 }
+
+/* listing sort/filter widgets: soften white to grey */
+.quarto-listing .form-select,
+.quarto-listing .form-control {
+  background-color: #3a3a42;
+  border-color: #4c4c57;
+  color: rgb(204, 204, 204);
+}
+.quarto-listing .input-group-text {
+  background-color: #31313a;
+  border-color: #4c4c57;
+  color: rgb(204, 204, 204);
+}
+.quarto-listing option {
+  background-color: #242323;
+  color: rgb(204, 204, 204);
+}
